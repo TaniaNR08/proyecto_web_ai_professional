@@ -1,0 +1,48 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap');
+:root{
+  --primary:#0f172a;
+  --accent:#2563eb;
+  --muted:#6b7280;
+  --card-bg:#ffffff;
+}
+*{box-sizing:border-box}
+body{font-family:'Poppins',sans-serif;background:#f4f6f9;color:var(--primary);margin:0;padding:0;}
+.container-center{max-width:1100px;margin:40px auto;padding:0 16px;}
+/* NAVBAR */
+.app-nav{background:var(--card-bg);box-shadow:0 2px 8px rgba(15,23,42,0.06);position:sticky;top:0;z-index:50;}
+.app-nav .brand{font-weight:700;color:var(--primary);}
+.app-nav .nav-link{color:var(--muted);}
+.app-nav .nav-link.active{color:var(--accent);font-weight:600;}
+
+/* HERO */
+.hero{display:flex;gap:20px;align-items:center;padding:28px;background:linear-gradient(90deg, rgba(37,99,235,0.06), rgba(37,99,235,0.02));border-radius:12px;margin-bottom:20px}
+.hero-img{width:45%;border-radius:12px;object-fit:cover;height:320px}
+.hero-copy{width:55%}
+
+/* CARDS */
+.card-modern{background:var(--card-bg);border-radius:12px;padding:18px;box-shadow:0 6px 18px rgba(2,6,23,0.06);}
+
+/* GALLERY */
+.gallery{margin-top:20px}
+.gallery-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:15px}
+.gallery-img{width:100%;height:160px;object-fit:cover;border-radius:10px;transition:transform .25s,box-shadow .25s;cursor:pointer}
+.gallery-img:hover{transform:scale(1.06);box-shadow:0 10px 24px rgba(15,23,42,0.14)}
+
+/* STATS */
+.stats-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.stat{padding:12px;border-radius:10px;background:linear-gradient(180deg,#fff,#f8fafc);text-align:center}
+
+/* NEWS */
+.news-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:12px}
+
+/* CONTACT */
+.form-row{display:flex;gap:12px;flex-wrap:wrap}
+.form-row .form-control{flex:1}
+
+/* FOOTER */
+.footer{margin-top:40px;padding:24px;background:#0b1220;color:#fff;border-radius:10px}
+@media (max-width:768px){
+  .hero{flex-direction:column}
+  .hero-img,.hero-copy{width:100%}
+  .stats-grid{grid-template-columns:repeat(1,1fr)}
+}
